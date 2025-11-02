@@ -1,14 +1,7 @@
-# 🛍️ Appscrip Frontend Assignment (Next.js)
+# 🛍️ Appscrip Frontend Assignment
 
 This is a **Next.js frontend project** built according to the given Figma design.  
 It replicates the layout and structure of a Product Listing Page (PLP) with filters, product cards, and a clean UI — matching the provided reference screenshots.
-
----
-
-## 🌐 Live Demo
-
-👉 **[View Live Project](https://appscrip-assignment-six.vercel.app/)**  
-*(Deployed on Vercel)*
 
 ---
 
@@ -45,7 +38,6 @@ It replicates the layout and structure of a Product Listing Page (PLP) with filt
 - **Language:** JavaScript (ES6)
 - **Package Manager:** npm
 - **API:** FakeStore API (for product data)
-- **Hosting:** [Vercel](https://vercel.com/)
 
 ---
 
@@ -53,6 +45,6 @@ It replicates the layout and structure of a Product Listing Page (PLP) with filt
 
 1. **Clone or Extract ZIP**
    ```bash
-   git clone https://github.com/Aishwarya-Naidu401/Appscrip_Assignment-main.git
+   git clone https://github.com/aliabrar21/Appscrip-Assignment
 
    cd Appscrip_Assignment
